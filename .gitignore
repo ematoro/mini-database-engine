@@ -1,0 +1,33 @@
+# Dependencias
+bin/
+obj/
+packages/
+*.user
+*.userosscache
+*.suo
+
+# Archivos de base de datos (¡importante! - no queremos datos en el repo)
+*.json
+!*.template.json  # Opcional: templates vacíos
+*.db
+*.sqlite
+
+# Archivos de configuración local
+appsettings.Development.json
+appsettings.Local.json
+
+# Archivos del IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Archivos de logs
+*.log
+logs/
+
+# Archivos de publicación
+*.nupkg
+*.snupkg
